@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color:rgb(222, 176, 208);
+            margin-top:200px;
+            margin-left:650px;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+        }
+        button{
+            background-color:#ffd8e7;
+            border-radius:5px;
+            margin-left:140px;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        function playwithsent(){
+        let str = prompt("Enter a sentence:");
+let word = prompt("Enter the word you want to replace:");
+let new_word = prompt("Enter the new word:");
+let substring = prompt("Enter a word to check if it's present in the sentence:");
+
+let count = str.split(" ").length
+let replace = str.replace(word, new_word)
+let Substring = str.includes(substring)
+alert(`Original: ${str}\n` +
+        `Total words: ${count}\n` +
+        `After replacing '${word}' with '${new_word}': ${replace}\n` +
+        `Is '${substring}' present? ${Substring}`);
+    }
+    </script>
+    <h1>Playing with sentence</h1>
+    <button onclick="playwithsent()">Wanna play ?</button>
+</body>
+</html>
